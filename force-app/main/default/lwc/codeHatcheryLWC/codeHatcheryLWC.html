@@ -1,0 +1,22 @@
+<template>
+    <lightning-card>
+        <div onclick={handleClick}>Hello</div>
+        <lightning-button 
+          variant="brand"
+          label="Get Details" 
+          onclick={handleClick} 
+        ></lightning-button>
+        
+    
+    <lightning-datatable
+      key-field="Id"
+      data={resdata}
+      columns={columns}
+    ></lightning-datatable>
+
+    <lightning-button variant="brand" label="Click Function"  onclick={handlefunction}></lightning-button>
+      <div class="abc"></div>
+      <lightning-button variant="brand" label="Set TImer"  onclick={handletimefunction}></lightning-button>
+    </lightning-card>
+    
+</template>

@@ -1,0 +1,8 @@
+<template>
+    <div>
+        <button onclick={startRecording} disabled={isRecording}>Start Recording</button>
+        <button onclick={stopRecording} disabled={isNotRecording}>Stop Recording</button>
+    </div>
+        <video id="videoElement" width="640" height="480" autoplay></video>
+    
+</template>

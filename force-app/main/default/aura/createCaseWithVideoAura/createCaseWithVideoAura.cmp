@@ -1,0 +1,6 @@
+<aura:component implements="lightning:utilityItem">
+	  <lightning:utilityBarAPI aura:id="utilitybar" />
+    	
+     <c:createCaseWithVideo onStartRecording = "{!c.startRecording}" onEndRecording = "{!c.endRecording}"
+                       onMinimise = "{!c.handleMinimise}" onMaximise = "{!c.handleMaximise}"></c:createCaseWithVideo>
+</aura:component>
